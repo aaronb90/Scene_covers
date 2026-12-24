@@ -122,10 +122,12 @@
  "documentary": {
   "v": 2,
   "used": {
-   "Won't You Be My Neighbor?:2018": "2026-12-24"
+   "Won't You Be My Neighbor?:2018": "2026-12-24",
+   "Diego Maradona:2019": "2026-12-24"
   },
   "count": {
-   "Won't You Be My Neighbor?:2018": 1
+   "Won't You Be My Neighbor?:2018": 1,
+   "Diego Maradona:2019": 1
   },
   "new": [
    "movie:1765072",
@@ -137,7 +139,8 @@
   ],
   "date": "2026-12-24",
   "ids": {
-   "Won't You Be My Neighbor?:2018": "movie:490003"
+   "Won't You Be My Neighbor?:2018": "movie:490003",
+   "Diego Maradona:2019": "movie:536841"
   }
  },
  "biography": {
