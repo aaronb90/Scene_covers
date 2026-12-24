@@ -14,7 +14,7 @@ CURATED = {
 "mystery": "Knives Out:2019;Shutter Island:2010;Se7en:1995;Memento:2000;Gone Girl:2014;Zodiac:2007;Vertigo:1958;Chinatown:1974;Mulholland Drive:2001;The Da Vinci Code:2006;Murder on the Orient Express:2017;Glass Onion:2022;~Twin Peaks:1990;~Sherlock:2010;The Girl with the Dragon Tattoo:2011;Death on the Nile:2022;~Broadchurch:2013;~True Detective:2014;~Mare of Easttown:2021;The Pale Blue Eye:2022;Searching:2018",
 "nordic-noir": "The Girl with the Dragon Tattoo:2009;The Girl with the Dragon Tattoo:2011;~The Bridge:2011;~The Killing:2007;~Trapped:2015;~Wallander:2008;Insomnia:1997;Headhunters:2011;The Keeper of Lost Causes:2013;A Conspiracy of Faith:2016;The Absent One:2014;Wind River:2017;~The Chestnut Man:2021",
 "drama": "The Shawshank Redemption:1994;Forrest Gump:1994;Titanic:1997;The Green Mile:1999;Schindler's List:1993;Fight Club:1999;Good Will Hunting:1997;Dead Poets Society:1989;Whiplash:2014;The Pursuit of Happyness:2006;A Beautiful Mind:2001;Joker:2019;Oppenheimer:2023;12 Angry Men:1957;One Flew Over the Cuckoo's Nest:1975;American Beauty:1999;The Social Network:2010;Rain Man:1988;Million Dollar Baby:2004;~Succession:2018;~The Crown:2016",
-"documentary": "Free Solo:2018;March of the Penguins:2005;Blackfish:2013;Senna:2010;Amy:2015;13th:2016;My Octopus Teacher:2020;Apollo 11:2019;Man on Wire:2008;Bowling for Columbine:2002;Fahrenheit 9/11:2004;Supersize Me:2004;An Inconvenient Truth:2006;Searching for Sugar Man:2012;Icarus:2017;Won't You Be My Neighbor?:2018;Citizenfour:2014;~Planet Earth II:2016;~Our Planet:2019;~The Last Dance:2020;~Making a Murderer:2015",
+"documentary": "Free Solo:2018;March of the Penguins:2005;Super Size Me:2004;Fahrenheit 9/11:2004;An Inconvenient Truth:2006;Blackfish:2013;Senna:2010;My Octopus Teacher:2020;This Is It:2009;The Social Dilemma:2020;Food, Inc.:2009;The Great Hack:2019;Seaspiracy:2021;The Tinder Swindler:2022;Diego Maradona:2019;~Planet Earth:2006;~Planet Earth II:2016;~Our Planet:2019;~The Last Dance:2020;~Making a Murderer:2015;~Tiger King:2020;~Formula 1: Drive to Survive:2019;~Beckham:2023;~Cosmos: A Spacetime Odyssey:2014;~Chef's Table:2015;~Conversations with a Killer: The Ted Bundy Tapes:2019;~Don't F**k with Cats: Hunting an Internet Killer:2019",
 "biography": "Oppenheimer:2023;Michael:2026;Bohemian Rhapsody:2018;The Wolf of Wall Street:2013;The Social Network:2010;Catch Me If You Can:2002;A Beautiful Mind:2001;Schindler's List:1993;Braveheart:1995;Lincoln:2012;The King's Speech:2010;Elvis:2022;Rocketman:2019;The Theory of Everything:2014;The Imitation Game:2014;Ray:2004;Walk the Line:2005;Ali:2001;Gandhi:1982;Amadeus:1984;Steve Jobs:2015",
 "historical": "Gladiator:2000;Braveheart:1995;Ben-Hur:1959;Spartacus:1960;Napoleon:2023;Kingdom of Heaven:2005;Troy:2004;Lincoln:2012;Amadeus:1984;Lawrence of Arabia:1962;Elizabeth:1998;The Last Samurai:2003;Apocalypto:2006;12 Years a Slave:2013;The Favourite:2018;~Chernobyl:2019;~The Crown:2016;~Vikings:2013;~Shogun:2024;The Northman:2022;~Rome:2005;~The Last Kingdom:2015",
 "war": "Saving Private Ryan:1998;1917:2019;Dunkirk:2017;Apocalypse Now:1979;Full Metal Jacket:1987;Platoon:1986;Hacksaw Ridge:2016;The Pianist:2002;Schindler's List:1993;Black Hawk Down:2001;Fury:2014;The Thin Red Line:1998;Das Boot:1981;Letters from Iwo Jima:2006;All Quiet on the Western Front:2022;American Sniper:2014;The Hurt Locker:2008;Enemy at the Gates:2001;~Band of Brothers:2001;~The Pacific:2010;The Longest Day:1962",
@@ -129,7 +129,7 @@ def allowed(cat, x, auto=False):
         return genres <= need | extra
     return True
 
-LOW = {"documentary": 100, "nederlands": 30, "k-drama": 100, "reality-tv": 20,
+LOW = {"documentary": 300, "nederlands": 30, "k-drama": 100, "reality-tv": 20,
        "sports-documentary": 50, "nature-wildlife": 50}
 
 def get(path, **p):
@@ -232,9 +232,9 @@ def main():
             s["new"] += [k for k in newest(cat) if k not in s["new"]]
         except Exception as e:
             print(cat, "nieuwe titels overslaan:", type(e).__name__)
-        if s.get("date") == TODAY.isoformat() and os.path.exists(f"scenes/{cat}.jpg"):
-            continue
         pool = text.split(";") + s["new"]
+        if any(s["used"].get(k) == TODAY.isoformat() for k in pool) and os.path.exists(f"scenes/{cat}.jpg"):
+            continue
         # langst niet getoond eerst, verder in vaste willekeurige volgorde
         pool.sort(key=lambda k: (s["used"].get(k, ""), hashlib.md5((cat + k).encode()).hexdigest()))
         recent = sorted(s["used"].items(), key=lambda x: x[1])[-10:]
