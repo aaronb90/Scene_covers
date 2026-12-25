@@ -25,3 +25,9 @@ jobs:
           git config user.email github-actions@github.com
           git add -A scenes state.json || exit 0
           git diff --cached --quiet || (git commit -m "new scenes" && git push)
+      # wacht tot GitHub de nieuwe afbeeldingen overal serveert, werk dan Nuvio bij
+      - if: always()
+        run: sleep 330 && python update_nuvio.py
+        env:
+          NUVIO_EMAIL: ${{ secrets.NUVIO_EMAIL }}
+          NUVIO_PASSWORD: ${{ secrets.NUVIO_PASSWORD }}
