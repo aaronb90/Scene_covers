@@ -233,8 +233,6 @@ def main():
         except Exception as e:
             print(cat, "nieuwe titels overslaan:", type(e).__name__)
         pool = text.split(";") + s["new"]
-        if any(s["used"].get(k) == TODAY.isoformat() for k in pool) and os.path.exists(f"scenes/{cat}.jpg"):
-            continue
         # langst niet getoond eerst, verder in vaste willekeurige volgorde
         pool.sort(key=lambda k: (s["used"].get(k, ""), hashlib.md5((cat + k).encode()).hexdigest()))
         recent = sorted(s["used"].items(), key=lambda x: x[1])[-10:]
@@ -252,7 +250,7 @@ def main():
                     continue
                 compose(img, LABELS.get(cat, cat.replace("-", " ").upper()), font).save(
                     f"scenes/{cat}.jpg", quality=90)
-                s["used"][key] = s["date"] = TODAY.isoformat()
+                s["used"][key] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
                 s["count"][key] = s["count"].get(key, 0) + 1
                 s.setdefault("ids", {})[key] = ident
                 print(cat, "->", key)
