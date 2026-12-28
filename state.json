@@ -12,510 +12,623 @@
   "movie:1284041": "horror",
   "tv:213375": "sci-fi",
   "tv:95350": "superhero",
-  "tv:288673": "sci-fi"
+  "tv:288673": "sci-fi",
+  "movie:1003596": "superhero"
  },
  "comedy": {
   "used": {
-   "~How I Met Your Mother:2005": "2026-12-27T23:08:07+00:00"
+   "~How I Met Your Mother:2005": "2026-12-27T23:08:07+00:00",
+   "21 Jump Street:2012": "2026-12-28T10:05:05+00:00"
   },
   "count": {
-   "~How I Met Your Mother:2005": 1
+   "~How I Met Your Mother:2005": 1,
+   "21 Jump Street:2012": 1
   },
-  "shown": "tv:1100"
+  "shown": "movie:64688"
  },
  "action": {
   "used": {
-   "Die Hard with a Vengeance:1995": "2026-12-27T23:08:08+00:00"
+   "Die Hard with a Vengeance:1995": "2026-12-27T23:08:08+00:00",
+   "Mad Max: Fury Road:2015": "2026-12-28T10:05:06+00:00"
   },
   "count": {
-   "Die Hard with a Vengeance:1995": 1
+   "Die Hard with a Vengeance:1995": 1,
+   "Mad Max: Fury Road:2015": 1
   },
-  "shown": "movie:1572"
+  "shown": "movie:76341"
  },
  "thriller": {
   "used": {
-   "Fall:2022": "2026-12-27T23:08:09+00:00"
+   "Fall:2022": "2026-12-27T23:08:09+00:00",
+   "The Fugitive:1993": "2026-12-28T10:05:06+00:00"
   },
   "count": {
-   "Fall:2022": 1
+   "Fall:2022": 1,
+   "The Fugitive:1993": 1
   },
-  "shown": "movie:985939"
+  "shown": "movie:5503"
  },
  "crime": {
   "used": {
-   "City of God:2002": "2026-12-27T23:08:10+00:00"
+   "City of God:2002": "2026-12-27T23:08:10+00:00",
+   "~Money Heist:2017": "2026-12-28T10:05:07+00:00"
   },
   "count": {
-   "City of God:2002": 1
+   "City of God:2002": 1,
+   "~Money Heist:2017": 1
   },
-  "shown": "movie:598"
+  "shown": "tv:71446"
  },
  "mystery": {
   "used": {
-   "The Others:2001": "2026-12-27T23:08:11+00:00"
+   "The Others:2001": "2026-12-27T23:08:11+00:00",
+   "The Da Vinci Code:2006": "2026-12-28T10:05:07+00:00"
   },
   "count": {
-   "The Others:2001": 1
+   "The Others:2001": 1,
+   "The Da Vinci Code:2006": 1
   },
-  "shown": "movie:1933"
+  "shown": "movie:591"
  },
  "nordic-noir": {
   "used": {
-   "~The Bridge:2011": "2026-12-27T23:08:11+00:00"
+   "~The Bridge:2011": "2026-12-27T23:08:11+00:00",
+   "A Conspiracy of Faith:2016": "2026-12-28T10:05:08+00:00"
   },
   "count": {
-   "~The Bridge:2011": 1
+   "~The Bridge:2011": 1,
+   "A Conspiracy of Faith:2016": 1
   },
-  "shown": "tv:45016"
+  "shown": "movie:348668"
  },
  "drama": {
   "used": {
-   "~Succession:2018": "2026-12-27T23:08:12+00:00"
+   "~Succession:2018": "2026-12-27T23:08:12+00:00",
+   "Marriage Story:2019": "2026-12-28T10:05:08+00:00"
   },
   "count": {
-   "~Succession:2018": 1
+   "~Succession:2018": 1,
+   "Marriage Story:2019": 1
   },
-  "shown": "tv:76331"
+  "shown": "movie:492188"
  },
  "documentary": {
   "used": {
-   "Man on Wire:2008": "2026-12-27T23:08:13+00:00"
+   "Man on Wire:2008": "2026-12-27T23:08:13+00:00",
+   "Blackfish:2013": "2026-12-28T10:05:09+00:00"
   },
   "count": {
-   "Man on Wire:2008": 1
+   "Man on Wire:2008": 1,
+   "Blackfish:2013": 1
   },
-  "shown": "movie:14048"
+  "shown": "movie:158999"
  },
  "biography": {
   "used": {
-   "Oppenheimer:2023": "2026-12-27T23:08:14+00:00"
+   "Oppenheimer:2023": "2026-12-27T23:08:14+00:00",
+   "Darkest Hour:2017": "2026-12-28T10:05:09+00:00"
   },
   "count": {
+   "Oppenheimer:2023": 1,
+   "Darkest Hour:2017": 1
+  },
+  "shown": "movie:399404"
+ },
+ "historical": {
+  "used": {
+   "The Last Samurai:2003": "2026-12-27T23:08:14+00:00",
+   "Spartacus:1960": "2026-12-28T10:05:10+00:00"
+  },
+  "count": {
+   "The Last Samurai:2003": 1,
+   "Spartacus:1960": 1
+  },
+  "shown": "movie:967"
+ },
+ "war": {
+  "used": {
+   "All Quiet on the Western Front:2022": "2026-12-27T23:08:15+00:00",
+   "Das Boot:1981": "2026-12-28T10:05:10+00:00"
+  },
+  "count": {
+   "All Quiet on the Western Front:2022": 1,
+   "Das Boot:1981": 1
+  },
+  "shown": "movie:387"
+ },
+ "adventure": {
+  "used": {
+   "Uncharted:2022": "2026-12-27T23:08:16+00:00",
+   "Jumanji: Welcome to the Jungle:2017": "2026-12-28T10:05:11+00:00"
+  },
+  "count": {
+   "Uncharted:2022": 1,
+   "Jumanji: Welcome to the Jungle:2017": 1
+  },
+  "shown": "movie:353486"
+ },
+ "sports": {
+  "used": {
+   "Rocky:1976": "2026-12-27T23:08:17+00:00",
+   "~Ted Lasso:2020": "2026-12-28T10:05:12+00:00"
+  },
+  "count": {
+   "Rocky:1976": 1,
+   "~Ted Lasso:2020": 1
+  },
+  "shown": "tv:97546"
+ },
+ "romance": {
+  "used": {
+   "La La Land:2016": "2026-12-27T23:08:18+00:00",
+   "~Normal People:2020": "2026-12-28T10:05:12+00:00"
+  },
+  "count": {
+   "La La Land:2016": 1,
+   "~Normal People:2020": 1
+  },
+  "shown": "tv:89905"
+ },
+ "sci-fi": {
+  "used": {
+   "Blade Runner 2049:2017": "2026-12-27T23:08:19+00:00",
+   "Star Wars:1977": "2026-12-28T10:05:13+00:00"
+  },
+  "count": {
+   "Blade Runner 2049:2017": 1,
+   "Star Wars:1977": 1
+  },
+  "shown": "movie:11"
+ },
+ "fantasy": {
+  "used": {
+   "Maleficent:2014": "2026-12-27T23:08:19+00:00",
+   "~The Witcher:2019": "2026-12-28T10:05:13+00:00"
+  },
+  "count": {
+   "Maleficent:2014": 1,
+   "~The Witcher:2019": 1
+  },
+  "shown": "tv:71912"
+ },
+ "horror": {
+  "used": {
+   "The Ring:2002": "2026-12-27T23:08:20+00:00",
+   "It:2017": "2026-12-28T10:05:14+00:00"
+  },
+  "count": {
+   "The Ring:2002": 1,
+   "It:2017": 1
+  },
+  "shown": "movie:346364"
+ },
+ "western": {
+  "used": {
+   "Hostiles:2017": "2026-12-27T23:08:21+00:00",
+   "True Grit:2010": "2026-12-28T10:05:14+00:00"
+  },
+  "count": {
+   "Hostiles:2017": 1,
+   "True Grit:2010": 1
+  },
+  "shown": "movie:44264"
+ },
+ "family": {
+  "used": {
+   "Free Willy:1993": "2026-12-27T23:08:22+00:00",
+   "The Wizard of Oz:1939": "2026-12-28T10:05:15+00:00"
+  },
+  "count": {
+   "Free Willy:1993": 1,
+   "The Wizard of Oz:1939": 1
+  },
+  "shown": "movie:630"
+ },
+ "animation": {
+  "used": {
+   "Monsters, Inc.:2001": "2026-12-27T23:08:22+00:00",
+   "Spider-Man: Into the Spider-Verse:2018": "2026-12-28T10:05:16+00:00"
+  },
+  "count": {
+   "Monsters, Inc.:2001": 1,
+   "Spider-Man: Into the Spider-Verse:2018": 1
+  },
+  "shown": "movie:324857"
+ },
+ "music": {
+  "used": {
+   "Singin' in the Rain:1952": "2026-12-27T23:08:23+00:00",
+   "Saturday Night Fever:1977": "2026-12-28T10:05:16+00:00"
+  },
+  "count": {
+   "Singin' in the Rain:1952": 1,
+   "Saturday Night Fever:1977": 1
+  },
+  "shown": "movie:11009"
+ },
+ "nederlands": {
+  "used": {
+   "New Kids Turbo:2010": "2026-12-27T23:08:24+00:00",
+   "Alles is Liefde:2007": "2026-12-28T10:05:16+00:00"
+  },
+  "count": {
+   "New Kids Turbo:2010": 1,
+   "Alles is Liefde:2007": 1
+  },
+  "shown": "movie:5497"
+ },
+ "based-on-a-true-story": {
+  "used": {
+   "Lone Survivor:2013": "2026-12-27T23:08:25+00:00",
+   "Green Book:2018": "2026-12-28T10:05:17+00:00"
+  },
+  "count": {
+   "Lone Survivor:2013": 1,
+   "Green Book:2018": 1
+  },
+  "shown": "movie:490132"
+ },
+ "true-crime": {
+  "used": {
+   "Dear Zachary: A Letter to a Son About His Father:2008": "2026-12-27T23:08:25+00:00",
+   "~Tiger King:2020": "2026-12-28T10:05:17+00:00"
+  },
+  "count": {
+   "Dear Zachary: A Letter to a Son About His Father:2008": 1,
+   "~Tiger King:2020": 1
+  },
+  "shown": "tv:100698"
+ },
+ "mindfuck": {
+  "used": {
+   "Fight Club:1999": "2026-12-27T23:08:26+00:00",
+   "Black Swan:2010": "2026-12-28T10:05:18+00:00"
+  },
+  "count": {
+   "Fight Club:1999": 1,
+   "Black Swan:2010": 1
+  },
+  "shown": "movie:44214"
+ },
+ "plot-twist": {
+  "used": {
+   "Fractured:2019": "2026-12-27T23:08:27+00:00",
+   "Primal Fear:1996": "2026-12-28T10:05:18+00:00"
+  },
+  "count": {
+   "Fractured:2019": 1,
+   "Primal Fear:1996": 1
+  },
+  "shown": "movie:1592"
+ },
+ "serial-killer": {
+  "used": {
+   "Scream:1996": "2026-12-27T23:08:27+00:00",
+   "~Dahmer - Monster: The Jeffrey Dahmer Story:2022": "2026-12-28T10:05:19+00:00"
+  },
+  "count": {
+   "Scream:1996": 1,
+   "~Dahmer - Monster: The Jeffrey Dahmer Story:2022": 1
+  },
+  "shown": "tv:113988"
+ },
+ "spy": {
+  "used": {
+   "Skyfall:2012": "2026-12-27T23:08:28+00:00",
+   "The Bourne Ultimatum:2007": "2026-12-28T10:05:19+00:00"
+  },
+  "count": {
+   "Skyfall:2012": 1,
+   "The Bourne Ultimatum:2007": 1
+  },
+  "shown": "movie:2503"
+ },
+ "whodunit": {
+  "used": {
+   "Glass Onion:2022": "2026-12-27T23:08:29+00:00",
+   "Death on the Nile:2022": "2026-12-28T10:05:20+00:00"
+  },
+  "count": {
+   "Glass Onion:2022": 1,
+   "Death on the Nile:2022": 1
+  },
+  "shown": "movie:505026"
+ },
+ "sports-documentary": {
+  "used": {
+   "~Welcome to Wrexham:2022": "2026-12-27T23:08:30+00:00",
+   "Free Solo:2018": "2026-12-28T10:05:21+00:00"
+  },
+  "count": {
+   "~Welcome to Wrexham:2022": 1,
+   "Free Solo:2018": 1
+  },
+  "shown": "movie:515042"
+ },
+ "road-trip": {
+  "used": {
+   "National Lampoon's Vacation:1983": "2026-12-27T23:08:31+00:00",
+   "Tommy Boy:1995": "2026-12-28T10:05:21+00:00"
+  },
+  "count": {
+   "National Lampoon's Vacation:1983": 1,
+   "Tommy Boy:1995": 1
+  },
+  "shown": "movie:11381"
+ },
+ "nature-wildlife": {
+  "used": {
+   "~Planet Earth III:2023": "2026-12-27T23:08:32+00:00",
+   "My Octopus Teacher:2020": "2026-12-28T10:05:22+00:00"
+  },
+  "count": {
+   "~Planet Earth III:2023": 1,
+   "My Octopus Teacher:2020": 1
+  },
+  "shown": "movie:682110"
+ },
+ "time-loop": {
+  "used": {
+   "Boss Level:2021": "2026-12-27T23:08:32+00:00",
+   "Edge of Tomorrow:2014": "2026-12-28T10:05:22+00:00"
+  },
+  "count": {
+   "Boss Level:2021": 1,
+   "Edge of Tomorrow:2014": 1
+  },
+  "shown": "movie:137113"
+ },
+ "legal-drama": {
+  "used": {
+   "The Lincoln Lawyer:2011": "2026-12-27T23:08:33+00:00",
+   "A Time to Kill:1996": "2026-12-28T10:05:23+00:00"
+  },
+  "count": {
+   "The Lincoln Lawyer:2011": 1,
+   "A Time to Kill:1996": 1
+  },
+  "shown": "movie:1645"
+ },
+ "maffia-gangster": {
+  "used": {
+   "Gangs of New York:2002": "2026-12-27T23:08:34+00:00",
+   "~Gomorrah:2014": "2026-12-28T10:05:23+00:00"
+  },
+  "count": {
+   "Gangs of New York:2002": 1,
+   "~Gomorrah:2014": 1
+  },
+  "shown": "tv:61068"
+ },
+ "holiday": {
+  "used": {
+   "Weekend at Bernie's:1989": "2026-12-27T23:08:34+00:00",
+   "Under the Tuscan Sun:2003": "2026-12-28T10:05:24+00:00"
+  },
+  "count": {
+   "Weekend at Bernie's:1989": 1,
+   "Under the Tuscan Sun:2003": 1
+  },
+  "shown": "movie:10934"
+ },
+ "summer": {
+  "used": {
+   "500 Days of Summer:2009": "2026-12-27T23:08:35+00:00",
+   "The Way Way Back:2013": "2026-12-28T10:05:25+00:00"
+  },
+  "count": {
+   "500 Days of Summer:2009": 1,
+   "The Way Way Back:2013": 1
+  },
+  "shown": "movie:147773"
+ },
+ "artificial-intelligence": {
+  "used": {
+   "Her:2013": "2026-12-27T23:08:36+00:00",
+   "M3GAN:2023": "2026-12-28T10:05:25+00:00"
+  },
+  "count": {
+   "Her:2013": 1,
+   "M3GAN:2023": 1
+  },
+  "shown": "movie:536554"
+ },
+ "satire-parody": {
+  "used": {
+   "~Veep:2012": "2026-12-27T23:08:36+00:00",
+   "Dr. Strangelove:1964": "2026-12-28T10:05:26+00:00"
+  },
+  "count": {
+   "~Veep:2012": 1,
+   "Dr. Strangelove:1964": 1
+  },
+  "shown": "movie:935"
+ },
+ "christmas": {
+  "used": {
+   "Spirited:2022": "2026-12-27T23:08:37+00:00",
+   "National Lampoon's Christmas Vacation:1989": "2026-12-28T10:05:26+00:00"
+  },
+  "count": {
+   "Spirited:2022": 1,
+   "National Lampoon's Christmas Vacation:1989": 1
+  },
+  "shown": "movie:5825"
+ },
+ "superhero": {
+  "used": {
+   "The Batman:2022": "2026-12-27T23:08:38+00:00",
+   "Wonder Woman:2017": "2026-12-28T10:05:27+00:00"
+  },
+  "count": {
+   "The Batman:2022": 1,
+   "Wonder Woman:2017": 1
+  },
+  "shown": "movie:297762"
+ },
+ "romcom": {
+  "used": {
+   "Sleepless in Seattle:1993": "2026-12-27T23:08:39+00:00",
+   "The Wedding Planner:2001": "2026-12-28T10:05:27+00:00"
+  },
+  "count": {
+   "Sleepless in Seattle:1993": 1,
+   "The Wedding Planner:2001": 1
+  },
+  "shown": "movie:2018"
+ },
+ "social-issues": {
+  "used": {
+   "Precious:2009": "2026-12-27T23:08:39+00:00",
+   "Boyz n the Hood:1991": "2026-12-28T10:05:28+00:00"
+  },
+  "count": {
+   "Precious:2009": 1,
+   "Boyz n the Hood:1991": 1
+  },
+  "shown": "movie:650"
+ },
+ "conspiracy": {
+  "used": {
+   "The Bourne Supremacy:2004": "2026-12-27T23:08:40+00:00",
+   "Enemy of the State:1998": "2026-12-28T10:05:28+00:00"
+  },
+  "count": {
+   "The Bourne Supremacy:2004": 1,
+   "Enemy of the State:1998": 1
+  },
+  "shown": "movie:9798"
+ },
+ "survival": {
+  "used": {
+   "Gravity:2013": "2026-12-27T23:08:41+00:00",
+   "Alive:1993": "2026-12-28T10:05:29+00:00"
+  },
+  "count": {
+   "Gravity:2013": 1,
+   "Alive:1993": 1
+  },
+  "shown": "movie:7305"
+ },
+ "loner": {
+  "used": {
+   "Into the Wild:2007": "2026-12-27T23:08:41+00:00",
+   "L\u00e9on: The Professional:1994": "2026-12-28T10:05:29+00:00"
+  },
+  "count": {
+   "Into the Wild:2007": 1,
+   "L\u00e9on: The Professional:1994": 1
+  },
+  "shown": "movie:101"
+ },
+ "k-drama": {
+  "used": {
+   "~Hotel del Luna:2019": "2026-12-27T23:08:42+00:00",
+   "~Mr. Sunshine:2018": "2026-12-28T10:05:30+00:00"
+  },
+  "count": {
+   "~Hotel del Luna:2019": 1,
+   "~Mr. Sunshine:2018": 1
+  },
+  "shown": "tv:75820"
+ },
+ "reality-tv": {
+  "used": {
+   "~Queer Eye:2018": "2026-12-27T23:08:43+00:00",
+   "~Love Island:2015": "2026-12-28T10:05:31+00:00"
+  },
+  "count": {
+   "~Queer Eye:2018": 1,
+   "~Love Island:2015": 1
+  },
+  "shown": "tv:66636"
+ },
+ "2020s": {
+  "used": {
+   "movie:1263337": "2026-12-27T23:08:44+00:00",
+   "Oppenheimer:2023": "2026-12-28T10:05:31+00:00"
+  },
+  "count": {
+   "movie:1263337": 1,
    "Oppenheimer:2023": 1
   },
   "shown": "movie:872585"
  },
- "historical": {
-  "used": {
-   "The Last Samurai:2003": "2026-12-27T23:08:14+00:00"
-  },
-  "count": {
-   "The Last Samurai:2003": 1
-  },
-  "shown": "movie:616"
- },
- "war": {
-  "used": {
-   "All Quiet on the Western Front:2022": "2026-12-27T23:08:15+00:00"
-  },
-  "count": {
-   "All Quiet on the Western Front:2022": 1
-  },
-  "shown": "movie:49046"
- },
- "adventure": {
-  "used": {
-   "Uncharted:2022": "2026-12-27T23:08:16+00:00"
-  },
-  "count": {
-   "Uncharted:2022": 1
-  },
-  "shown": "movie:335787"
- },
- "sports": {
-  "used": {
-   "Rocky:1976": "2026-12-27T23:08:17+00:00"
-  },
-  "count": {
-   "Rocky:1976": 1
-  },
-  "shown": "movie:1366"
- },
- "romance": {
-  "used": {
-   "La La Land:2016": "2026-12-27T23:08:18+00:00"
-  },
-  "count": {
-   "La La Land:2016": 1
-  },
-  "shown": "movie:313369"
- },
- "sci-fi": {
-  "used": {
-   "Blade Runner 2049:2017": "2026-12-27T23:08:19+00:00"
-  },
-  "count": {
-   "Blade Runner 2049:2017": 1
-  },
-  "shown": "movie:335984"
- },
- "fantasy": {
-  "used": {
-   "Maleficent:2014": "2026-12-27T23:08:19+00:00"
-  },
-  "count": {
-   "Maleficent:2014": 1
-  },
-  "shown": "movie:102651"
- },
- "horror": {
-  "used": {
-   "The Ring:2002": "2026-12-27T23:08:20+00:00"
-  },
-  "count": {
-   "The Ring:2002": 1
-  },
-  "shown": "movie:565"
- },
- "western": {
-  "used": {
-   "Hostiles:2017": "2026-12-27T23:08:21+00:00"
-  },
-  "count": {
-   "Hostiles:2017": 1
-  },
-  "shown": "movie:384680"
- },
- "family": {
-  "used": {
-   "Free Willy:1993": "2026-12-27T23:08:22+00:00"
-  },
-  "count": {
-   "Free Willy:1993": 1
-  },
-  "shown": "movie:1634"
- },
- "animation": {
-  "used": {
-   "Monsters, Inc.:2001": "2026-12-27T23:08:22+00:00"
-  },
-  "count": {
-   "Monsters, Inc.:2001": 1
-  },
-  "shown": "movie:585"
- },
- "music": {
-  "used": {
-   "Singin' in the Rain:1952": "2026-12-27T23:08:23+00:00"
-  },
-  "count": {
-   "Singin' in the Rain:1952": 1
-  },
-  "shown": "movie:872"
- },
- "nederlands": {
-  "used": {
-   "New Kids Turbo:2010": "2026-12-27T23:08:24+00:00"
-  },
-  "count": {
-   "New Kids Turbo:2010": 1
-  },
-  "shown": "movie:46523"
- },
- "based-on-a-true-story": {
-  "used": {
-   "Lone Survivor:2013": "2026-12-27T23:08:25+00:00"
-  },
-  "count": {
-   "Lone Survivor:2013": 1
-  },
-  "shown": "movie:193756"
- },
- "true-crime": {
-  "used": {
-   "Dear Zachary: A Letter to a Son About His Father:2008": "2026-12-27T23:08:25+00:00"
-  },
-  "count": {
-   "Dear Zachary: A Letter to a Son About His Father:2008": 1
-  },
-  "shown": "movie:15584"
- },
- "mindfuck": {
-  "used": {
-   "Fight Club:1999": "2026-12-27T23:08:26+00:00"
-  },
-  "count": {
-   "Fight Club:1999": 1
-  },
-  "shown": "movie:550"
- },
- "plot-twist": {
-  "used": {
-   "Fractured:2019": "2026-12-27T23:08:27+00:00"
-  },
-  "count": {
-   "Fractured:2019": 1
-  },
-  "shown": "movie:568091"
- },
- "serial-killer": {
-  "used": {
-   "Scream:1996": "2026-12-27T23:08:27+00:00"
-  },
-  "count": {
-   "Scream:1996": 1
-  },
-  "shown": "movie:4232"
- },
- "spy": {
-  "used": {
-   "Skyfall:2012": "2026-12-27T23:08:28+00:00"
-  },
-  "count": {
-   "Skyfall:2012": 1
-  },
-  "shown": "movie:37724"
- },
- "whodunit": {
-  "used": {
-   "Glass Onion:2022": "2026-12-27T23:08:29+00:00"
-  },
-  "count": {
-   "Glass Onion:2022": 1
-  },
-  "shown": "movie:661374"
- },
- "sports-documentary": {
-  "used": {
-   "~Welcome to Wrexham:2022": "2026-12-27T23:08:30+00:00"
-  },
-  "count": {
-   "~Welcome to Wrexham:2022": 1
-  },
-  "shown": "tv:126929"
- },
- "road-trip": {
-  "used": {
-   "National Lampoon's Vacation:1983": "2026-12-27T23:08:31+00:00"
-  },
-  "count": {
-   "National Lampoon's Vacation:1983": 1
-  },
-  "shown": "movie:11153"
- },
- "nature-wildlife": {
-  "used": {
-   "~Planet Earth III:2023": "2026-12-27T23:08:32+00:00"
-  },
-  "count": {
-   "~Planet Earth III:2023": 1
-  },
-  "shown": "tv:116156"
- },
- "time-loop": {
-  "used": {
-   "Boss Level:2021": "2026-12-27T23:08:32+00:00"
-  },
-  "count": {
-   "Boss Level:2021": 1
-  },
-  "shown": "movie:513310"
- },
- "legal-drama": {
-  "used": {
-   "The Lincoln Lawyer:2011": "2026-12-27T23:08:33+00:00"
-  },
-  "count": {
-   "The Lincoln Lawyer:2011": 1
-  },
-  "shown": "movie:50348"
- },
- "maffia-gangster": {
-  "used": {
-   "Gangs of New York:2002": "2026-12-27T23:08:34+00:00"
-  },
-  "count": {
-   "Gangs of New York:2002": 1
-  },
-  "shown": "movie:3131"
- },
- "holiday": {
-  "used": {
-   "Weekend at Bernie's:1989": "2026-12-27T23:08:34+00:00"
-  },
-  "count": {
-   "Weekend at Bernie's:1989": 1
-  },
-  "shown": "movie:8491"
- },
- "summer": {
-  "used": {
-   "500 Days of Summer:2009": "2026-12-27T23:08:35+00:00"
-  },
-  "count": {
-   "500 Days of Summer:2009": 1
-  },
-  "shown": "movie:19913"
- },
- "artificial-intelligence": {
-  "used": {
-   "Her:2013": "2026-12-27T23:08:36+00:00"
-  },
-  "count": {
-   "Her:2013": 1
-  },
-  "shown": "movie:152601"
- },
- "satire-parody": {
-  "used": {
-   "~Veep:2012": "2026-12-27T23:08:36+00:00"
-  },
-  "count": {
-   "~Veep:2012": 1
-  },
-  "shown": "tv:2947"
- },
- "christmas": {
-  "used": {
-   "Spirited:2022": "2026-12-27T23:08:37+00:00"
-  },
-  "count": {
-   "Spirited:2022": 1
-  },
-  "shown": "movie:632856"
- },
- "superhero": {
-  "used": {
-   "The Batman:2022": "2026-12-27T23:08:38+00:00"
-  },
-  "count": {
-   "The Batman:2022": 1
-  },
-  "shown": "movie:414906"
- },
- "romcom": {
-  "used": {
-   "Sleepless in Seattle:1993": "2026-12-27T23:08:39+00:00"
-  },
-  "count": {
-   "Sleepless in Seattle:1993": 1
-  },
-  "shown": "movie:858"
- },
- "social-issues": {
-  "used": {
-   "Precious:2009": "2026-12-27T23:08:39+00:00"
-  },
-  "count": {
-   "Precious:2009": 1
-  },
-  "shown": "movie:25793"
- },
- "conspiracy": {
-  "used": {
-   "The Bourne Supremacy:2004": "2026-12-27T23:08:40+00:00"
-  },
-  "count": {
-   "The Bourne Supremacy:2004": 1
-  },
-  "shown": "movie:2502"
- },
- "survival": {
-  "used": {
-   "Gravity:2013": "2026-12-27T23:08:41+00:00"
-  },
-  "count": {
-   "Gravity:2013": 1
-  },
-  "shown": "movie:49047"
- },
- "loner": {
-  "used": {
-   "Into the Wild:2007": "2026-12-27T23:08:41+00:00"
-  },
-  "count": {
-   "Into the Wild:2007": 1
-  },
-  "shown": "movie:5915"
- },
- "k-drama": {
-  "used": {
-   "~Hotel del Luna:2019": "2026-12-27T23:08:42+00:00"
-  },
-  "count": {
-   "~Hotel del Luna:2019": 1
-  },
-  "shown": "tv:90447"
- },
- "reality-tv": {
-  "used": {
-   "~Queer Eye:2018": "2026-12-27T23:08:43+00:00"
-  },
-  "count": {
-   "~Queer Eye:2018": 1
-  },
-  "shown": "tv:76922"
- },
- "2020s": {
-  "used": {
-   "movie:1263337": "2026-12-27T23:08:44+00:00"
-  },
-  "count": {
-   "movie:1263337": 1
-  },
-  "shown": "movie:1263337"
- },
  "2010s": {
   "used": {
-   "The Social Network:2010": "2026-12-27T23:08:44+00:00"
+   "The Social Network:2010": "2026-12-27T23:08:44+00:00",
+   "~Stranger Things:2016": "2026-12-28T10:05:32+00:00"
   },
   "count": {
-   "The Social Network:2010": 1
+   "The Social Network:2010": 1,
+   "~Stranger Things:2016": 1
   },
-  "shown": "movie:37799"
+  "shown": "tv:66732"
  },
  "2000s": {
   "used": {
-   "~The Office:2005": "2026-12-27T23:08:45+00:00"
+   "~The Office:2005": "2026-12-27T23:08:45+00:00",
+   "Avatar:2009": "2026-12-28T10:05:32+00:00"
   },
   "count": {
-   "~The Office:2005": 1
+   "~The Office:2005": 1,
+   "Avatar:2009": 1
   },
-  "shown": "tv:2316"
+  "shown": "movie:19995"
  },
  "1990s": {
   "used": {
-   "Jurassic Park:1993": "2026-12-27T23:08:46+00:00"
+   "Jurassic Park:1993": "2026-12-27T23:08:46+00:00",
+   "Home Alone:1990": "2026-12-28T10:05:33+00:00"
   },
   "count": {
-   "Jurassic Park:1993": 1
+   "Jurassic Park:1993": 1,
+   "Home Alone:1990": 1
   },
-  "shown": "movie:329"
+  "shown": "movie:771"
  },
  "1980s": {
   "used": {
-   "The Terminator:1984": "2026-12-27T23:08:46+00:00"
+   "The Terminator:1984": "2026-12-27T23:08:46+00:00",
+   "Raiders of the Lost Ark:1981": "2026-12-28T10:05:34+00:00"
   },
   "count": {
-   "The Terminator:1984": 1
+   "The Terminator:1984": 1,
+   "Raiders of the Lost Ark:1981": 1
   },
-  "shown": "movie:218"
+  "shown": "movie:85"
  },
  "1970s": {
   "used": {
-   "Taxi Driver:1976": "2026-12-27T23:08:47+00:00"
+   "Taxi Driver:1976": "2026-12-27T23:08:47+00:00",
+   "The Godfather:1972": "2026-12-28T10:05:34+00:00"
   },
   "count": {
-   "Taxi Driver:1976": 1
+   "Taxi Driver:1976": 1,
+   "The Godfather:1972": 1
   },
-  "shown": "movie:103"
+  "shown": "movie:238"
  },
  "1960s": {
   "used": {
-   "Psycho:1960": "2026-12-27T23:08:48+00:00"
+   "Psycho:1960": "2026-12-27T23:08:48+00:00",
+   "West Side Story:1961": "2026-12-28T10:05:35+00:00"
   },
   "count": {
-   "Psycho:1960": 1
+   "Psycho:1960": 1,
+   "West Side Story:1961": 1
   },
-  "shown": "movie:539"
+  "shown": "movie:1725"
  },
  "1950s-before": {
   "used": {
-   "Gone with the Wind:1939": "2026-12-27T23:08:49+00:00"
+   "Gone with the Wind:1939": "2026-12-27T23:08:49+00:00",
+   "12 Angry Men:1957": "2026-12-28T10:05:35+00:00"
   },
   "count": {
-   "Gone with the Wind:1939": 1
+   "Gone with the Wind:1939": 1,
+   "12 Angry Men:1957": 1
   },
-  "shown": "movie:770"
+  "shown": "movie:389"
  }
 }
