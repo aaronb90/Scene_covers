@@ -28,7 +28,8 @@
    "Liar Liar:1997": "2026-12-30T23:52:25+00:00",
    "Meet the Parents:2000": "2026-12-31T09:42:30+00:00",
    "Anchorman: The Legend of Ron Burgundy:2004": "2026-12-31T17:59:49+00:00",
-   "Bruce Almighty:2003": "2026-12-31T23:48:20+00:00"
+   "Bruce Almighty:2003": "2026-12-31T23:48:20+00:00",
+   "~Seinfeld:1989": "2027-01-01T09:59:10+00:00"
   },
   "count": {
    "~How I Met Your Mother:2005": 1,
@@ -42,9 +43,10 @@
    "Liar Liar:1997": 1,
    "Meet the Parents:2000": 1,
    "Anchorman: The Legend of Ron Burgundy:2004": 1,
-   "Bruce Almighty:2003": 1
+   "Bruce Almighty:2003": 1,
+   "~Seinfeld:1989": 1
   },
-  "shown": "movie:310"
+  "shown": "tv:1400"
  },
  "action": {
   "used": {
@@ -59,7 +61,8 @@
    "Speed:1994": "2026-12-30T23:52:26+00:00",
    "Top Gun:1986": "2026-12-31T09:42:31+00:00",
    "First Blood:1982": "2026-12-31T17:59:50+00:00",
-   "Deadpool & Wolverine:2024": "2026-12-31T23:48:21+00:00"
+   "Deadpool & Wolverine:2024": "2026-12-31T23:48:21+00:00",
+   "Con Air:1997": "2027-01-01T09:59:11+00:00"
   },
   "count": {
    "Die Hard with a Vengeance:1995": 1,
@@ -73,9 +76,10 @@
    "Speed:1994": 1,
    "Top Gun:1986": 1,
    "First Blood:1982": 1,
-   "Deadpool & Wolverine:2024": 1
+   "Deadpool & Wolverine:2024": 1,
+   "Con Air:1997": 1
   },
-  "shown": "movie:533535"
+  "shown": "movie:1701"
  },
  "thriller": {
   "used": {
@@ -90,7 +94,8 @@
    "Taken:2008": "2026-12-30T23:52:26+00:00",
    "Jaws:1975": "2026-12-31T09:42:31+00:00",
    "Prisoners:2013": "2026-12-31T17:59:50+00:00",
-   "Collateral:2004": "2026-12-31T23:48:21+00:00"
+   "Collateral:2004": "2026-12-31T23:48:21+00:00",
+   "The Girl on the Train:2016": "2027-01-01T09:59:11+00:00"
   },
   "count": {
    "Fall:2022": 1,
@@ -104,9 +109,10 @@
    "Taken:2008": 1,
    "Jaws:1975": 1,
    "Prisoners:2013": 1,
-   "Collateral:2004": 1
+   "Collateral:2004": 1,
+   "The Girl on the Train:2016": 1
   },
-  "shown": "movie:1538"
+  "shown": "movie:346685"
  },
  "crime": {
   "used": {
@@ -121,7 +127,8 @@
    "Point Blank:1967": "2026-12-30T23:52:27+00:00",
    "Reservoir Dogs:1992": "2026-12-31T09:42:31+00:00",
    "~Breaking Bad:2008": "2026-12-31T17:59:51+00:00",
-   "Ocean's Eleven:2001": "2026-12-31T23:48:22+00:00"
+   "Ocean's Eleven:2001": "2026-12-31T23:48:22+00:00",
+   "~Better Call Saul:2015": "2027-01-01T09:59:11+00:00"
   },
   "count": {
    "City of God:2002": 1,
@@ -135,9 +142,10 @@
    "Point Blank:1967": 1,
    "Reservoir Dogs:1992": 1,
    "~Breaking Bad:2008": 1,
-   "Ocean's Eleven:2001": 1
+   "Ocean's Eleven:2001": 1,
+   "~Better Call Saul:2015": 1
   },
-  "shown": "movie:161"
+  "shown": "tv:60059"
  },
  "mystery": {
   "used": {
@@ -152,7 +160,8 @@
    "~Lost:2004": "2026-12-30T23:52:28+00:00",
    "~Twin Peaks:1990": "2026-12-31T09:42:32+00:00",
    "~From:2022": "2026-12-31T17:59:51+00:00",
-   "Memento:2000": "2026-12-31T23:48:22+00:00"
+   "Memento:2000": "2026-12-31T23:48:22+00:00",
+   "The Pale Blue Eye:2022": "2027-01-01T09:59:12+00:00"
   },
   "count": {
    "The Others:2001": 1,
@@ -166,9 +175,10 @@
    "~Lost:2004": 1,
    "~Twin Peaks:1990": 1,
    "~From:2022": 1,
-   "Memento:2000": 1
+   "Memento:2000": 1,
+   "The Pale Blue Eye:2022": 1
   },
-  "shown": "movie:77"
+  "shown": "movie:800815"
  },
  "nordic-noir": {
   "used": {
@@ -183,7 +193,8 @@
    "~Trapped:2015": "2026-12-30T23:52:28+00:00",
    "The Girl with the Dragon Tattoo:2011": "2026-12-31T09:42:32+00:00",
    "~Wallander:2008": "2026-12-31T17:59:52+00:00",
-   "Wind River:2017": "2026-12-31T23:48:23+00:00"
+   "Wind River:2017": "2026-12-31T23:48:23+00:00",
+   "~The Killing:2007": "2027-01-01T09:59:12+00:00"
   },
   "count": {
    "~The Bridge:2011": 1,
@@ -197,9 +208,10 @@
    "~Trapped:2015": 1,
    "The Girl with the Dragon Tattoo:2011": 1,
    "~Wallander:2008": 1,
-   "Wind River:2017": 1
+   "Wind River:2017": 1,
+   "~The Killing:2007": 1
   },
-  "shown": "movie:395834"
+  "shown": "tv:32368"
  },
  "drama": {
   "used": {
@@ -214,7 +226,8 @@
    "The Green Mile:1999": "2026-12-30T23:52:29+00:00",
    "~Mad Men:2007": "2026-12-31T09:42:33+00:00",
    "Good Will Hunting:1997": "2026-12-31T17:59:52+00:00",
-   "~Yellowstone:2018": "2026-12-31T23:48:23+00:00"
+   "~Yellowstone:2018": "2026-12-31T23:48:23+00:00",
+   "Manchester by the Sea:2016": "2027-01-01T09:59:13+00:00"
   },
   "count": {
    "~Succession:2018": 1,
@@ -228,9 +241,10 @@
    "The Green Mile:1999": 1,
    "~Mad Men:2007": 1,
    "Good Will Hunting:1997": 1,
-   "~Yellowstone:2018": 1
+   "~Yellowstone:2018": 1,
+   "Manchester by the Sea:2016": 1
   },
-  "shown": "tv:73586"
+  "shown": "movie:334541"
  },
  "documentary": {
   "used": {
@@ -245,7 +259,8 @@
    "~The Vietnam War:2017": "2026-12-30T23:52:29+00:00",
    "Fahrenheit 9/11:2004": "2026-12-31T09:42:34+00:00",
    "Super Size Me:2004": "2026-12-31T17:59:52+00:00",
-   "The Social Dilemma:2020": "2026-12-31T23:48:23+00:00"
+   "The Social Dilemma:2020": "2026-12-31T23:48:23+00:00",
+   "Food, Inc.:2009": "2027-01-01T09:59:13+00:00"
   },
   "count": {
    "Man on Wire:2008": 1,
@@ -259,9 +274,10 @@
    "~The Vietnam War:2017": 1,
    "Fahrenheit 9/11:2004": 1,
    "Super Size Me:2004": 1,
-   "The Social Dilemma:2020": 1
+   "The Social Dilemma:2020": 1,
+   "Food, Inc.:2009": 1
   },
-  "shown": "movie:656690"
+  "shown": "movie:18570"
  },
  "biography": {
   "used": {
@@ -276,7 +292,8 @@
    "The Aviator:2004": "2026-12-30T23:52:30+00:00",
    "Gandhi:1982": "2026-12-31T09:42:34+00:00",
    "A Complete Unknown:2024": "2026-12-31T17:59:53+00:00",
-   "The Wolf of Wall Street:2013": "2026-12-31T23:48:24+00:00"
+   "The Wolf of Wall Street:2013": "2026-12-31T23:48:24+00:00",
+   "A Beautiful Mind:2001": "2027-01-01T09:59:14+00:00"
   },
   "count": {
    "Oppenheimer:2023": 1,
@@ -290,9 +307,10 @@
    "The Aviator:2004": 1,
    "Gandhi:1982": 1,
    "A Complete Unknown:2024": 1,
-   "The Wolf of Wall Street:2013": 1
+   "The Wolf of Wall Street:2013": 1,
+   "A Beautiful Mind:2001": 1
   },
-  "shown": "movie:106646"
+  "shown": "movie:453"
  },
  "historical": {
   "used": {
@@ -307,7 +325,8 @@
    "Marie Antoinette:2006": "2026-12-30T23:52:30+00:00",
    "Gladiator:2000": "2026-12-31T09:42:34+00:00",
    "The Ten Commandments:1956": "2026-12-31T17:59:53+00:00",
-   "Braveheart:1995": "2026-12-31T23:48:25+00:00"
+   "Braveheart:1995": "2026-12-31T23:48:25+00:00",
+   "~Chernobyl:2019": "2027-01-01T09:59:14+00:00"
   },
   "count": {
    "The Last Samurai:2003": 1,
@@ -321,9 +340,10 @@
    "Marie Antoinette:2006": 1,
    "Gladiator:2000": 1,
    "The Ten Commandments:1956": 1,
-   "Braveheart:1995": 1
+   "Braveheart:1995": 1,
+   "~Chernobyl:2019": 1
   },
-  "shown": "movie:197"
+  "shown": "tv:87108"
  },
  "war": {
   "used": {
@@ -338,7 +358,8 @@
    "Black Hawk Down:2001": "2026-12-30T23:52:30+00:00",
    "The Hurt Locker:2008": "2026-12-31T09:42:35+00:00",
    "Pearl Harbor:2001": "2026-12-31T17:59:53+00:00",
-   "Apocalypse Now:1979": "2026-12-31T23:48:25+00:00"
+   "Apocalypse Now:1979": "2026-12-31T23:48:25+00:00",
+   "Dunkirk:2017": "2027-01-01T09:59:15+00:00"
   },
   "count": {
    "All Quiet on the Western Front:2022": 1,
@@ -352,9 +373,10 @@
    "Black Hawk Down:2001": 1,
    "The Hurt Locker:2008": 1,
    "Pearl Harbor:2001": 1,
-   "Apocalypse Now:1979": 1
+   "Apocalypse Now:1979": 1,
+   "Dunkirk:2017": 1
   },
-  "shown": "movie:28"
+  "shown": "movie:374720"
  },
  "adventure": {
   "used": {
@@ -369,7 +391,8 @@
    "Indiana Jones and the Temple of Doom:1984": "2026-12-30T23:52:31+00:00",
    "King Kong:2005": "2026-12-31T09:42:36+00:00",
    "The Goonies:1985": "2026-12-31T17:59:54+00:00",
-   "Pirates of the Caribbean: Dead Man's Chest:2006": "2026-12-31T23:48:26+00:00"
+   "Pirates of the Caribbean: Dead Man's Chest:2006": "2026-12-31T23:48:26+00:00",
+   "National Treasure:2004": "2027-01-01T09:59:15+00:00"
   },
   "count": {
    "Uncharted:2022": 1,
@@ -383,9 +406,10 @@
    "Indiana Jones and the Temple of Doom:1984": 1,
    "King Kong:2005": 1,
    "The Goonies:1985": 1,
-   "Pirates of the Caribbean: Dead Man's Chest:2006": 1
+   "Pirates of the Caribbean: Dead Man's Chest:2006": 1,
+   "National Treasure:2004": 1
   },
-  "shown": "movie:58"
+  "shown": "movie:2059"
  },
  "sports": {
   "used": {
@@ -400,7 +424,8 @@
    "Remember the Titans:2000": "2026-12-30T23:52:32+00:00",
    "Any Given Sunday:1999": "2026-12-31T09:42:36+00:00",
    "Rush:2013": "2026-12-31T17:59:54+00:00",
-   "The Fighter:2010": "2026-12-31T23:48:26+00:00"
+   "The Fighter:2010": "2026-12-31T23:48:26+00:00",
+   "Southpaw:2015": "2027-01-01T09:59:16+00:00"
   },
   "count": {
    "Rocky:1976": 1,
@@ -414,9 +439,10 @@
    "Remember the Titans:2000": 1,
    "Any Given Sunday:1999": 1,
    "Rush:2013": 1,
-   "The Fighter:2010": 1
+   "The Fighter:2010": 1,
+   "Southpaw:2015": 1
   },
-  "shown": "movie:45317"
+  "shown": "movie:307081"
  },
  "romance": {
   "used": {
@@ -431,7 +457,8 @@
    "Call Me by Your Name:2017": "2026-12-30T23:52:32+00:00",
    "Pride & Prejudice:2005": "2026-12-31T09:42:37+00:00",
    "The Notebook:2004": "2026-12-31T17:59:55+00:00",
-   "Before Sunrise:1995": "2026-12-31T23:48:27+00:00"
+   "Before Sunrise:1995": "2026-12-31T23:48:27+00:00",
+   "Fifty Shades of Grey:2015": "2027-01-01T09:59:16+00:00"
   },
   "count": {
    "La La Land:2016": 1,
@@ -445,9 +472,10 @@
    "Call Me by Your Name:2017": 1,
    "Pride & Prejudice:2005": 1,
    "The Notebook:2004": 1,
-   "Before Sunrise:1995": 1
+   "Before Sunrise:1995": 1,
+   "Fifty Shades of Grey:2015": 1
   },
-  "shown": "movie:76"
+  "shown": "movie:216015"
  },
  "sci-fi": {
   "used": {
@@ -462,7 +490,8 @@
    "Interstellar:2014": "2026-12-30T23:52:33+00:00",
    "Independence Day:1996": "2026-12-31T09:42:37+00:00",
    "tv:213375": "2026-12-31T17:59:55+00:00",
-   "E.T. the Extra-Terrestrial:1982": "2026-12-31T23:48:27+00:00"
+   "E.T. the Extra-Terrestrial:1982": "2026-12-31T23:48:27+00:00",
+   "~Fallout:2024": "2027-01-01T09:59:17+00:00"
   },
   "count": {
    "Blade Runner 2049:2017": 1,
@@ -476,9 +505,10 @@
    "Interstellar:2014": 1,
    "Independence Day:1996": 1,
    "tv:213375": 1,
-   "E.T. the Extra-Terrestrial:1982": 1
+   "E.T. the Extra-Terrestrial:1982": 1,
+   "~Fallout:2024": 1
   },
-  "shown": "movie:601"
+  "shown": "tv:106379"
  },
  "fantasy": {
   "used": {
@@ -493,7 +523,8 @@
    "Wicked:2024": "2026-12-30T23:52:34+00:00",
    "The Lord of the Rings: The Two Towers:2002": "2026-12-31T09:42:38+00:00",
    "Fantastic Beasts and Where to Find Them:2016": "2026-12-31T17:59:55+00:00",
-   "The NeverEnding Story:1984": "2026-12-31T23:48:27+00:00"
+   "The NeverEnding Story:1984": "2026-12-31T23:48:27+00:00",
+   "Harry Potter and the Deathly Hallows: Part 2:2011": "2027-01-01T09:59:17+00:00"
   },
   "count": {
    "Maleficent:2014": 1,
@@ -507,9 +538,10 @@
    "Wicked:2024": 1,
    "The Lord of the Rings: The Two Towers:2002": 1,
    "Fantastic Beasts and Where to Find Them:2016": 1,
-   "The NeverEnding Story:1984": 1
+   "The NeverEnding Story:1984": 1,
+   "Harry Potter and the Deathly Hallows: Part 2:2011": 1
   },
-  "shown": "movie:34584"
+  "shown": "movie:12445"
  },
  "horror": {
   "used": {
@@ -524,7 +556,8 @@
    "The Exorcist:1973": "2026-12-30T23:52:34+00:00",
    "Nosferatu:2024": "2026-12-31T09:42:38+00:00",
    "Poltergeist:1982": "2026-12-31T17:59:55+00:00",
-   "The Conjuring:2013": "2026-12-31T23:48:28+00:00"
+   "The Conjuring:2013": "2026-12-31T23:48:28+00:00",
+   "Talk to Me:2023": "2027-01-01T09:59:18+00:00"
   },
   "count": {
    "The Ring:2002": 1,
@@ -538,9 +571,10 @@
    "The Exorcist:1973": 1,
    "Nosferatu:2024": 1,
    "Poltergeist:1982": 1,
-   "The Conjuring:2013": 1
+   "The Conjuring:2013": 1,
+   "Talk to Me:2023": 1
   },
-  "shown": "movie:138843"
+  "shown": "movie:1008042"
  },
  "western": {
   "used": {
@@ -555,7 +589,8 @@
    "Once Upon a Time in the West:1968": "2026-12-30T23:52:35+00:00",
    "Django Unchained:2012": "2026-12-31T09:42:39+00:00",
    "For a Few Dollars More:1965": "2026-12-31T17:59:56+00:00",
-   "The Magnificent Seven:2016": "2026-12-31T23:48:28+00:00"
+   "The Magnificent Seven:2016": "2026-12-31T23:48:28+00:00",
+   "A Fistful of Dollars:1964": "2027-01-01T09:59:18+00:00"
   },
   "count": {
    "Hostiles:2017": 1,
@@ -569,9 +604,10 @@
    "Once Upon a Time in the West:1968": 1,
    "Django Unchained:2012": 1,
    "For a Few Dollars More:1965": 1,
-   "The Magnificent Seven:2016": 1
+   "The Magnificent Seven:2016": 1,
+   "A Fistful of Dollars:1964": 1
   },
-  "shown": "movie:333484"
+  "shown": "movie:391"
  },
  "family": {
   "used": {
@@ -586,7 +622,8 @@
    "Cheaper by the Dozen:2003": "2026-12-30T23:52:35+00:00",
    "Paddington 2:2017": "2026-12-31T09:42:39+00:00",
    "Wonka:2023": "2026-12-31T17:59:56+00:00",
-   "Charlie and the Chocolate Factory:2005": "2026-12-31T23:48:29+00:00"
+   "Charlie and the Chocolate Factory:2005": "2026-12-31T23:48:29+00:00",
+   "Beethoven:1992": "2027-01-01T09:59:18+00:00"
   },
   "count": {
    "Free Willy:1993": 1,
@@ -600,9 +637,10 @@
    "Cheaper by the Dozen:2003": 1,
    "Paddington 2:2017": 1,
    "Wonka:2023": 1,
-   "Charlie and the Chocolate Factory:2005": 1
+   "Charlie and the Chocolate Factory:2005": 1,
+   "Beethoven:1992": 1
   },
-  "shown": "movie:118"
+  "shown": "movie:11806"
  },
  "animation": {
   "used": {
@@ -617,7 +655,8 @@
    "~Arcane:2021": "2026-12-30T23:52:36+00:00",
    "Coco:2017": "2026-12-31T09:42:40+00:00",
    "Moana:2016": "2026-12-31T17:59:57+00:00",
-   "The Super Mario Bros. Movie:2023": "2026-12-31T23:48:29+00:00"
+   "The Super Mario Bros. Movie:2023": "2026-12-31T23:48:29+00:00",
+   "Beauty and the Beast:1991": "2027-01-01T09:59:19+00:00"
   },
   "count": {
    "Monsters, Inc.:2001": 1,
@@ -631,9 +670,10 @@
    "~Arcane:2021": 1,
    "Coco:2017": 1,
    "Moana:2016": 1,
-   "The Super Mario Bros. Movie:2023": 1
+   "The Super Mario Bros. Movie:2023": 1,
+   "Beauty and the Beast:1991": 1
   },
-  "shown": "movie:502356"
+  "shown": "movie:10020"
  },
  "music": {
   "used": {
@@ -648,7 +688,8 @@
    "West Side Story:1961": "2026-12-30T23:52:36+00:00",
    "This Is Spinal Tap:1984": "2026-12-31T09:42:40+00:00",
    "Walk the Line:2005": "2026-12-31T17:59:57+00:00",
-   "Purple Rain:1984": "2026-12-31T23:48:30+00:00"
+   "Purple Rain:1984": "2026-12-31T23:48:30+00:00",
+   "Moulin Rouge!:2001": "2027-01-01T09:59:20+00:00"
   },
   "count": {
    "Singin' in the Rain:1952": 1,
@@ -662,9 +703,10 @@
    "West Side Story:1961": 1,
    "This Is Spinal Tap:1984": 1,
    "Walk the Line:2005": 1,
-   "Purple Rain:1984": 1
+   "Purple Rain:1984": 1,
+   "Moulin Rouge!:2001": 1
   },
-  "shown": "movie:13763"
+  "shown": "movie:824"
  },
  "nederlands": {
   "used": {
@@ -679,7 +721,8 @@
    "Spoorloos:1988": "2026-12-30T23:52:37+00:00",
    "De lift:1983": "2026-12-31T09:42:41+00:00",
    "Karakter:1997": "2026-12-31T17:59:57+00:00",
-   "Turks fruit:1973": "2026-12-31T23:48:30+00:00"
+   "Turks fruit:1973": "2026-12-31T23:48:30+00:00",
+   "Flodder:1986": "2027-01-01T09:59:20+00:00"
   },
   "count": {
    "New Kids Turbo:2010": 1,
@@ -693,9 +736,10 @@
    "Spoorloos:1988": 1,
    "De lift:1983": 1,
    "Karakter:1997": 1,
-   "Turks fruit:1973": 1
+   "Turks fruit:1973": 1,
+   "Flodder:1986": 1
   },
-  "shown": "movie:21035"
+  "shown": "movie:10570"
  },
  "based-on-a-true-story": {
   "used": {
@@ -710,7 +754,8 @@
    "The Impossible:2012": "2026-12-30T23:52:37+00:00",
    "Spotlight:2015": "2026-12-31T09:42:41+00:00",
    "The Revenant:2015": "2026-12-31T17:59:58+00:00",
-   "Only the Brave:2017": "2026-12-31T23:48:31+00:00"
+   "Only the Brave:2017": "2026-12-31T23:48:31+00:00",
+   "Argo:2012": "2027-01-01T09:59:20+00:00"
   },
   "count": {
    "Lone Survivor:2013": 1,
@@ -724,9 +769,10 @@
    "The Impossible:2012": 1,
    "Spotlight:2015": 1,
    "The Revenant:2015": 1,
-   "Only the Brave:2017": 1
+   "Only the Brave:2017": 1,
+   "Argo:2012": 1
   },
-  "shown": "movie:395991"
+  "shown": "movie:68734"
  },
  "true-crime": {
   "used": {
@@ -741,7 +787,8 @@
    "~Making a Murderer:2015": "2026-12-30T23:52:38+00:00",
    "~Evil Genius:2018": "2026-12-31T09:42:42+00:00",
    "~Worst Roommate Ever:2022": "2026-12-31T17:59:58+00:00",
-   "Amanda Knox:2016": "2026-12-31T23:48:31+00:00"
+   "Amanda Knox:2016": "2026-12-31T23:48:31+00:00",
+   "~Wild Wild Country:2018": "2027-01-01T09:59:21+00:00"
   },
   "count": {
    "Dear Zachary: A Letter to a Son About His Father:2008": 1,
@@ -755,9 +802,10 @@
    "~Making a Murderer:2015": 1,
    "~Evil Genius:2018": 1,
    "~Worst Roommate Ever:2022": 1,
-   "Amanda Knox:2016": 1
+   "Amanda Knox:2016": 1,
+   "~Wild Wild Country:2018": 1
   },
-  "shown": "movie:411009"
+  "shown": "tv:77601"
  },
  "mindfuck": {
   "used": {
@@ -772,7 +820,8 @@
    "~Dark:2017": "2026-12-30T23:52:38+00:00",
    "~Black Mirror:2011": "2026-12-31T09:42:42+00:00",
    "Tenet:2020": "2026-12-31T17:59:58+00:00",
-   "The Butterfly Effect:2004": "2026-12-31T23:48:32+00:00"
+   "The Butterfly Effect:2004": "2026-12-31T23:48:32+00:00",
+   "Vanilla Sky:2001": "2027-01-01T09:59:22+00:00"
   },
   "count": {
    "Fight Club:1999": 1,
@@ -786,9 +835,10 @@
    "~Dark:2017": 1,
    "~Black Mirror:2011": 1,
    "Tenet:2020": 1,
-   "The Butterfly Effect:2004": 1
+   "The Butterfly Effect:2004": 1,
+   "Vanilla Sky:2001": 1
   },
-  "shown": "movie:1954"
+  "shown": "movie:1903"
  },
  "plot-twist": {
   "used": {
@@ -803,7 +853,8 @@
    "Unbreakable:2000": "2026-12-30T23:52:39+00:00",
    "Predestination:2014": "2026-12-31T09:42:43+00:00",
    "The Invisible Guest:2017": "2026-12-31T17:59:59+00:00",
-   "The Sting:1973": "2026-12-31T23:48:32+00:00"
+   "The Sting:1973": "2026-12-31T23:48:32+00:00",
+   "Orphan:2009": "2027-01-01T09:59:22+00:00"
   },
   "count": {
    "Fractured:2019": 1,
@@ -817,9 +868,10 @@
    "Unbreakable:2000": 1,
    "Predestination:2014": 1,
    "The Invisible Guest:2017": 1,
-   "The Sting:1973": 1
+   "The Sting:1973": 1,
+   "Orphan:2009": 1
   },
-  "shown": "movie:9277"
+  "shown": "movie:21208"
  },
  "serial-killer": {
   "used": {
@@ -834,7 +886,8 @@
    "~Dexter:2006": "2026-12-30T23:52:40+00:00",
    "Kiss the Girls:1997": "2026-12-31T09:42:43+00:00",
    "Red Dragon:2002": "2026-12-31T17:59:59+00:00",
-   "Copycat:1995": "2026-12-31T23:48:32+00:00"
+   "Copycat:1995": "2026-12-31T23:48:32+00:00",
+   "The Silence of the Lambs:1991": "2027-01-01T09:59:23+00:00"
   },
   "count": {
    "Scream:1996": 1,
@@ -848,9 +901,10 @@
    "~Dexter:2006": 1,
    "Kiss the Girls:1997": 1,
    "Red Dragon:2002": 1,
-   "Copycat:1995": 1
+   "Copycat:1995": 1,
+   "The Silence of the Lambs:1991": 1
   },
-  "shown": "movie:1710"
+  "shown": "movie:274"
  },
  "spy": {
   "used": {
@@ -865,7 +919,8 @@
    "No Time to Die:2021": "2026-12-30T23:52:40+00:00",
    "Casino Royale:2006": "2026-12-31T09:42:44+00:00",
    "Munich:2005": "2026-12-31T18:00:00+00:00",
-   "~Homeland:2011": "2026-12-31T23:48:33+00:00"
+   "~Homeland:2011": "2026-12-31T23:48:33+00:00",
+   "Atomic Blonde:2017": "2027-01-01T09:59:23+00:00"
   },
   "count": {
    "Skyfall:2012": 1,
@@ -879,9 +934,10 @@
    "No Time to Die:2021": 1,
    "Casino Royale:2006": 1,
    "Munich:2005": 1,
-   "~Homeland:2011": 1
+   "~Homeland:2011": 1,
+   "Atomic Blonde:2017": 1
   },
-  "shown": "tv:1407"
+  "shown": "movie:341013"
  },
  "whodunit": {
   "used": {
@@ -896,7 +952,8 @@
    "Knives Out:2019": "2026-12-30T23:52:41+00:00",
    "Gosford Park:2001": "2026-12-31T09:42:45+00:00",
    "~The White Lotus:2021": "2026-12-31T18:00:00+00:00",
-   "See How They Run:2022": "2026-12-31T23:48:34+00:00"
+   "See How They Run:2022": "2026-12-31T23:48:34+00:00",
+   "A Haunting in Venice:2023": "2027-01-01T09:59:24+00:00"
   },
   "count": {
    "Glass Onion:2022": 1,
@@ -910,9 +967,10 @@
    "Knives Out:2019": 1,
    "Gosford Park:2001": 1,
    "~The White Lotus:2021": 1,
-   "See How They Run:2022": 1
+   "See How They Run:2022": 1,
+   "A Haunting in Venice:2023": 1
   },
-  "shown": "movie:766475"
+  "shown": "movie:945729"
  },
  "sports-documentary": {
   "used": {
@@ -927,7 +985,8 @@
    "Senna:2010": "2026-12-30T23:52:42+00:00",
    "~Sunderland 'Til I Die:2018": "2026-12-31T09:42:45+00:00",
    "Diego Maradona:2019": "2026-12-31T18:00:01+00:00",
-   "The Dawn Wall:2017": "2026-12-31T23:48:34+00:00"
+   "The Dawn Wall:2017": "2026-12-31T23:48:34+00:00",
+   "When We Were Kings:1996": "2027-01-01T09:59:24+00:00"
   },
   "count": {
    "~Welcome to Wrexham:2022": 1,
@@ -941,9 +1000,10 @@
    "Senna:2010": 1,
    "~Sunderland 'Til I Die:2018": 1,
    "Diego Maradona:2019": 1,
-   "The Dawn Wall:2017": 1
+   "The Dawn Wall:2017": 1,
+   "When We Were Kings:1996": 1
   },
-  "shown": "movie:489471"
+  "shown": "movie:10548"
  },
  "road-trip": {
   "used": {
@@ -958,7 +1018,8 @@
    "We're the Millers:2013": "2026-12-30T23:52:42+00:00",
    "Road Trip:2000": "2026-12-31T09:42:46+00:00",
    "Thelma & Louise:1991": "2026-12-31T18:00:01+00:00",
-   "Due Date:2010": "2026-12-31T23:48:35+00:00"
+   "Due Date:2010": "2026-12-31T23:48:35+00:00",
+   "RV:2006": "2027-01-01T09:59:25+00:00"
   },
   "count": {
    "National Lampoon's Vacation:1983": 1,
@@ -972,9 +1033,10 @@
    "We're the Millers:2013": 1,
    "Road Trip:2000": 1,
    "Thelma & Louise:1991": 1,
-   "Due Date:2010": 1
+   "Due Date:2010": 1,
+   "RV:2006": 1
   },
-  "shown": "movie:41733"
+  "shown": "movie:9530"
  },
  "nature-wildlife": {
   "used": {
@@ -989,7 +1051,8 @@
    "Bears:2014": "2026-12-30T23:52:43+00:00",
    "Virunga:2014": "2026-12-31T09:42:46+00:00",
    "~Blue Planet II:2017": "2026-12-31T18:00:02+00:00",
-   "~Our Planet:2019": "2026-12-31T23:48:36+00:00"
+   "~Our Planet:2019": "2026-12-31T23:48:36+00:00",
+   "~Africa:2013": "2027-01-01T09:59:26+00:00"
   },
   "count": {
    "~Planet Earth III:2023": 1,
@@ -1003,9 +1066,10 @@
    "Bears:2014": 1,
    "Virunga:2014": 1,
    "~Blue Planet II:2017": 1,
-   "~Our Planet:2019": 1
+   "~Our Planet:2019": 1,
+   "~Africa:2013": 1
   },
-  "shown": "tv:83880"
+  "shown": "tv:46664"
  },
  "time-loop": {
   "used": {
@@ -1020,7 +1084,8 @@
    "Looper:2012": "2026-12-30T23:52:44+00:00",
    "Triangle:2009": "2026-12-31T09:42:47+00:00",
    "Timecrimes:2007": "2026-12-31T18:00:02+00:00",
-   "Run Lola Run:1998": "2026-12-31T23:48:36+00:00"
+   "Run Lola Run:1998": "2026-12-31T23:48:36+00:00",
+   "Happy Death Day:2017": "2027-01-01T09:59:26+00:00"
   },
   "count": {
    "Boss Level:2021": 1,
@@ -1034,9 +1099,10 @@
    "Looper:2012": 1,
    "Triangle:2009": 1,
    "Timecrimes:2007": 1,
-   "Run Lola Run:1998": 1
+   "Run Lola Run:1998": 1,
+   "Happy Death Day:2017": 1
   },
-  "shown": "movie:104"
+  "shown": "movie:440021"
  },
  "legal-drama": {
   "used": {
@@ -1051,7 +1117,8 @@
    "Anatomy of a Fall:2023": "2026-12-30T23:52:44+00:00",
    "~Suits:2011": "2026-12-31T09:42:47+00:00",
    "Just Mercy:2019": "2026-12-31T18:00:02+00:00",
-   "Philadelphia:1993": "2026-12-31T23:48:37+00:00"
+   "Philadelphia:1993": "2026-12-31T23:48:37+00:00",
+   "Michael Clayton:2007": "2027-01-01T09:59:26+00:00"
   },
   "count": {
    "The Lincoln Lawyer:2011": 1,
@@ -1065,9 +1132,10 @@
    "Anatomy of a Fall:2023": 1,
    "~Suits:2011": 1,
    "Just Mercy:2019": 1,
-   "Philadelphia:1993": 1
+   "Philadelphia:1993": 1,
+   "Michael Clayton:2007": 1
   },
-  "shown": "movie:9800"
+  "shown": "movie:4566"
  },
  "maffia-gangster": {
   "used": {
@@ -1082,7 +1150,8 @@
    "Legend:2015": "2026-12-30T23:52:45+00:00",
    "A Bronx Tale:1993": "2026-12-31T09:42:48+00:00",
    "~Boardwalk Empire:2010": "2026-12-31T18:00:03+00:00",
-   "Goodfellas:1990": "2026-12-31T23:48:37+00:00"
+   "Goodfellas:1990": "2026-12-31T23:48:37+00:00",
+   "Casino:1995": "2027-01-01T09:59:27+00:00"
   },
   "count": {
    "Gangs of New York:2002": 1,
@@ -1096,9 +1165,10 @@
    "Legend:2015": 1,
    "A Bronx Tale:1993": 1,
    "~Boardwalk Empire:2010": 1,
-   "Goodfellas:1990": 1
+   "Goodfellas:1990": 1,
+   "Casino:1995": 1
   },
-  "shown": "movie:769"
+  "shown": "movie:524"
  },
  "holiday": {
   "used": {
@@ -1113,7 +1183,8 @@
    "Johnny English Reborn:2011": "2026-12-30T23:52:46+00:00",
    "Blended:2014": "2026-12-31T09:42:48+00:00",
    "Mr. Bean's Holiday:2007": "2026-12-31T18:00:03+00:00",
-   "Mamma Mia!:2008": "2026-12-31T23:48:38+00:00"
+   "Mamma Mia!:2008": "2026-12-31T23:48:38+00:00",
+   "The Inbetweeners Movie:2011": "2027-01-01T09:59:27+00:00"
   },
   "count": {
    "Weekend at Bernie's:1989": 1,
@@ -1127,9 +1198,10 @@
    "Johnny English Reborn:2011": 1,
    "Blended:2014": 1,
    "Mr. Bean's Holiday:2007": 1,
-   "Mamma Mia!:2008": 1
+   "Mamma Mia!:2008": 1,
+   "The Inbetweeners Movie:2011": 1
   },
-  "shown": "movie:11631"
+  "shown": "movie:69798"
  },
  "summer": {
   "used": {
@@ -1144,7 +1216,8 @@
    "Dazed and Confused:1993": "2026-12-30T23:52:46+00:00",
    "Adventureland:2009": "2026-12-31T09:42:49+00:00",
    "Stand by Me:1986": "2026-12-31T18:00:04+00:00",
-   "American Pie 2:2001": "2026-12-31T23:48:38+00:00"
+   "American Pie 2:2001": "2026-12-31T23:48:38+00:00",
+   "Grown Ups:2010": "2027-01-01T09:59:28+00:00"
   },
   "count": {
    "500 Days of Summer:2009": 1,
@@ -1158,9 +1231,10 @@
    "Dazed and Confused:1993": 1,
    "Adventureland:2009": 1,
    "Stand by Me:1986": 1,
-   "American Pie 2:2001": 1
+   "American Pie 2:2001": 1,
+   "Grown Ups:2010": 1
   },
-  "shown": "movie:2770"
+  "shown": "movie:38365"
  },
  "artificial-intelligence": {
   "used": {
@@ -1175,7 +1249,8 @@
    "Mission: Impossible - Dead Reckoning Part One:2023": "2026-12-30T23:52:47+00:00",
    "Chappie:2015": "2026-12-31T09:42:49+00:00",
    "WarGames:1983": "2026-12-31T18:00:04+00:00",
-   "2001: A Space Odyssey:1968": "2026-12-31T23:48:39+00:00"
+   "2001: A Space Odyssey:1968": "2026-12-31T23:48:39+00:00",
+   "Transcendence:2014": "2027-01-01T09:59:28+00:00"
   },
   "count": {
    "Her:2013": 1,
@@ -1189,9 +1264,10 @@
    "Mission: Impossible - Dead Reckoning Part One:2023": 1,
    "Chappie:2015": 1,
    "WarGames:1983": 1,
-   "2001: A Space Odyssey:1968": 1
+   "2001: A Space Odyssey:1968": 1,
+   "Transcendence:2014": 1
   },
-  "shown": "movie:62"
+  "shown": "movie:157353"
  },
  "satire-parody": {
   "used": {
@@ -1206,7 +1282,8 @@
    "Idiocracy:2006": "2026-12-30T23:52:47+00:00",
    "Monty Python's Life of Brian:1979": "2026-12-31T09:42:50+00:00",
    "The Naked Gun:1988": "2026-12-31T18:00:04+00:00",
-   "Tropic Thunder:2008": "2026-12-31T23:48:39+00:00"
+   "Tropic Thunder:2008": "2026-12-31T23:48:39+00:00",
+   "The Menu:2022": "2027-01-01T09:59:29+00:00"
   },
   "count": {
    "~Veep:2012": 1,
@@ -1220,9 +1297,10 @@
    "Idiocracy:2006": 1,
    "Monty Python's Life of Brian:1979": 1,
    "The Naked Gun:1988": 1,
-   "Tropic Thunder:2008": 1
+   "Tropic Thunder:2008": 1,
+   "The Menu:2022": 1
   },
-  "shown": "movie:7446"
+  "shown": "movie:593643"
  },
  "christmas": {
   "used": {
@@ -1237,7 +1315,8 @@
    "Christmas with the Kranks:2004": "2026-12-30T23:52:48+00:00",
    "It's a Wonderful Life:1946": "2026-12-31T09:42:50+00:00",
    "Scrooged:1988": "2026-12-31T18:00:05+00:00",
-   "The Family Stone:2005": "2026-12-31T23:48:40+00:00"
+   "The Family Stone:2005": "2026-12-31T23:48:40+00:00",
+   "Miracle on 34th Street:1994": "2027-01-01T09:59:29+00:00"
   },
   "count": {
    "Spirited:2022": 1,
@@ -1251,9 +1330,10 @@
    "Christmas with the Kranks:2004": 1,
    "It's a Wonderful Life:1946": 1,
    "Scrooged:1988": 1,
-   "The Family Stone:2005": 1
+   "The Family Stone:2005": 1,
+   "Miracle on 34th Street:1994": 1
   },
-  "shown": "movie:9043"
+  "shown": "movie:10510"
  },
  "superhero": {
   "used": {
@@ -1268,7 +1348,8 @@
    "Iron Man:2008": "2026-12-30T23:52:49+00:00",
    "~The Penguin:2024": "2026-12-31T09:42:51+00:00",
    "Batman Begins:2005": "2026-12-31T18:00:05+00:00",
-   "The Dark Knight:2008": "2026-12-31T23:48:40+00:00"
+   "The Dark Knight:2008": "2026-12-31T23:48:40+00:00",
+   "Batman:1989": "2027-01-01T09:59:30+00:00"
   },
   "count": {
    "The Batman:2022": 1,
@@ -1282,9 +1363,10 @@
    "Iron Man:2008": 1,
    "~The Penguin:2024": 1,
    "Batman Begins:2005": 1,
-   "The Dark Knight:2008": 1
+   "The Dark Knight:2008": 1,
+   "Batman:1989": 1
   },
-  "shown": "movie:155"
+  "shown": "movie:268"
  },
  "romcom": {
   "used": {
@@ -1299,7 +1381,8 @@
    "What Women Want:2000": "2026-12-30T23:52:49+00:00",
    "~Emily in Paris:2020": "2026-12-31T09:42:52+00:00",
    "Bridget Jones's Diary:2001": "2026-12-31T18:00:06+00:00",
-   "How to Lose a Guy in 10 Days:2003": "2026-12-31T23:48:41+00:00"
+   "How to Lose a Guy in 10 Days:2003": "2026-12-31T23:48:41+00:00",
+   "Clueless:1995": "2027-01-01T09:59:30+00:00"
   },
   "count": {
    "Sleepless in Seattle:1993": 1,
@@ -1313,9 +1396,10 @@
    "What Women Want:2000": 1,
    "~Emily in Paris:2020": 1,
    "Bridget Jones's Diary:2001": 1,
-   "How to Lose a Guy in 10 Days:2003": 1
+   "How to Lose a Guy in 10 Days:2003": 1,
+   "Clueless:1995": 1
   },
-  "shown": "movie:9919"
+  "shown": "movie:9603"
  },
  "social-issues": {
   "used": {
@@ -1330,7 +1414,8 @@
    "~Maid:2021": "2026-12-30T23:52:50+00:00",
    "The Florida Project:2017": "2026-12-31T09:42:52+00:00",
    "Nomadland:2020": "2026-12-31T18:00:06+00:00",
-   "BlacKkKlansman:2018": "2026-12-31T23:48:41+00:00"
+   "BlacKkKlansman:2018": "2026-12-31T23:48:41+00:00",
+   "Trainspotting:1996": "2027-01-01T09:59:31+00:00"
   },
   "count": {
    "Precious:2009": 1,
@@ -1344,9 +1429,10 @@
    "~Maid:2021": 1,
    "The Florida Project:2017": 1,
    "Nomadland:2020": 1,
-   "BlacKkKlansman:2018": 1
+   "BlacKkKlansman:2018": 1,
+   "Trainspotting:1996": 1
   },
-  "shown": "movie:487558"
+  "shown": "movie:627"
  },
  "conspiracy": {
   "used": {
@@ -1361,7 +1447,8 @@
    "Eyes Wide Shut:1999": "2026-12-30T23:52:50+00:00",
    "Snowden:2016": "2026-12-31T09:42:53+00:00",
    "The Parallax View:1974": "2026-12-31T18:00:07+00:00",
-   "JFK:1991": "2026-12-31T23:48:42+00:00"
+   "JFK:1991": "2026-12-31T23:48:42+00:00",
+   "V for Vendetta:2006": "2027-01-01T09:59:32+00:00"
   },
   "count": {
    "The Bourne Supremacy:2004": 1,
@@ -1375,9 +1462,10 @@
    "Eyes Wide Shut:1999": 1,
    "Snowden:2016": 1,
    "The Parallax View:1974": 1,
-   "JFK:1991": 1
+   "JFK:1991": 1,
+   "V for Vendetta:2006": 1
   },
-  "shown": "movie:820"
+  "shown": "movie:752"
  },
  "survival": {
   "used": {
@@ -1392,7 +1480,8 @@
    "The Hunger Games: Catching Fire:2013": "2026-12-30T23:52:51+00:00",
    "The Descent:2005": "2026-12-31T09:42:53+00:00",
    "Everest:2015": "2026-12-31T18:00:07+00:00",
-   "All Is Lost:2013": "2026-12-31T23:48:42+00:00"
+   "All Is Lost:2013": "2026-12-31T23:48:42+00:00",
+   "The Grey:2011": "2027-01-01T09:59:32+00:00"
   },
   "count": {
    "Gravity:2013": 1,
@@ -1406,13 +1495,14 @@
    "The Hunger Games: Catching Fire:2013": 1,
    "The Descent:2005": 1,
    "Everest:2015": 1,
-   "All Is Lost:2013": 1
+   "All Is Lost:2013": 1,
+   "The Grey:2011": 1
   },
-  "shown": "movie:152747"
+  "shown": "movie:120881"
  },
  "loner": {
   "used": {
-   "Into the Wild:2007": "2026-12-27T23:08:41+00:00",
+   "Into the Wild:2007": "2027-01-01T09:59:32+00:00",
    "L\u00e9on: The Professional:1994": "2026-12-28T10:05:29+00:00",
    "A Man Called Otto:2022": "2026-12-28T20:58:39+00:00",
    "The American:2010": "2026-12-29T09:50:09+00:00",
@@ -1426,7 +1516,7 @@
    "Lost in Translation:2003": "2026-12-31T23:48:43+00:00"
   },
   "count": {
-   "Into the Wild:2007": 1,
+   "Into the Wild:2007": 2,
    "L\u00e9on: The Professional:1994": 1,
    "A Man Called Otto:2022": 1,
    "The American:2010": 1,
@@ -1439,7 +1529,7 @@
    "Le Samoura\u00ef:1967": 1,
    "Lost in Translation:2003": 1
   },
-  "shown": "movie:153"
+  "shown": "movie:5915"
  },
  "k-drama": {
   "used": {
@@ -1454,7 +1544,8 @@
    "~Moving:2023": "2026-12-30T23:52:53+00:00",
    "~Kingdom:2019": "2026-12-31T09:42:54+00:00",
    "~Extraordinary Attorney Woo:2022": "2026-12-31T18:00:08+00:00",
-   "~The Glory:2022": "2026-12-31T23:48:43+00:00"
+   "~The Glory:2022": "2026-12-31T23:48:43+00:00",
+   "~Itaewon Class:2020": "2027-01-01T09:59:33+00:00"
   },
   "count": {
    "~Hotel del Luna:2019": 1,
@@ -1468,9 +1559,10 @@
    "~Moving:2023": 1,
    "~Kingdom:2019": 1,
    "~Extraordinary Attorney Woo:2022": 1,
-   "~The Glory:2022": 1
+   "~The Glory:2022": 1,
+   "~Itaewon Class:2020": 1
   },
-  "shown": "tv:136283"
+  "shown": "tv:96162"
  },
  "reality-tv": {
   "used": {
@@ -1485,7 +1577,8 @@
    "~The Bachelor:2002": "2026-12-30T23:52:53+00:00",
    "~Hell's Kitchen:2005": "2026-12-31T09:42:55+00:00",
    "~Squid Game: The Challenge:2023": "2026-12-31T18:00:08+00:00",
-   "~Selling Sunset:2019": "2026-12-31T23:48:44+00:00"
+   "~Selling Sunset:2019": "2026-12-31T23:48:44+00:00",
+   "~MasterChef:2010": "2027-01-01T09:59:33+00:00"
   },
   "count": {
    "~Queer Eye:2018": 1,
@@ -1499,9 +1592,10 @@
    "~The Bachelor:2002": 1,
    "~Hell's Kitchen:2005": 1,
    "~Squid Game: The Challenge:2023": 1,
-   "~Selling Sunset:2019": 1
+   "~Selling Sunset:2019": 1,
+   "~MasterChef:2010": 1
   },
-  "shown": "tv:87826"
+  "shown": "tv:40290"
  },
  "2020s": {
   "used": {
@@ -1516,7 +1610,8 @@
    "tv:288673": "2026-12-30T23:52:54+00:00",
    "Deadpool & Wolverine:2024": "2026-12-31T09:42:56+00:00",
    "Everything Everywhere All at Once:2022": "2026-12-31T18:00:09+00:00",
-   "movie:1101383": "2026-12-31T23:48:44+00:00"
+   "movie:1101383": "2026-12-31T23:48:44+00:00",
+   "movie:1212763": "2027-01-01T09:59:34+00:00"
   },
   "count": {
    "movie:1263337": 1,
@@ -1530,9 +1625,10 @@
    "tv:288673": 1,
    "Deadpool & Wolverine:2024": 1,
    "Everything Everywhere All at Once:2022": 1,
-   "movie:1101383": 1
+   "movie:1101383": 1,
+   "movie:1212763": 1
   },
-  "shown": "movie:1101383"
+  "shown": "movie:1212763"
  },
  "2010s": {
   "used": {
@@ -1547,7 +1643,8 @@
    "The Wolf of Wall Street:2013": "2026-12-30T23:52:55+00:00",
    "Gone Girl:2014": "2026-12-31T09:42:56+00:00",
    "Joker:2019": "2026-12-31T18:00:09+00:00",
-   "Get Out:2017": "2026-12-31T23:48:45+00:00"
+   "Get Out:2017": "2026-12-31T23:48:45+00:00",
+   "La La Land:2016": "2027-01-01T09:59:34+00:00"
   },
   "count": {
    "The Social Network:2010": 1,
@@ -1561,9 +1658,10 @@
    "The Wolf of Wall Street:2013": 1,
    "Gone Girl:2014": 1,
    "Joker:2019": 1,
-   "Get Out:2017": 1
+   "Get Out:2017": 1,
+   "La La Land:2016": 1
   },
-  "shown": "movie:419430"
+  "shown": "movie:313369"
  },
  "2000s": {
   "used": {
@@ -1578,7 +1676,8 @@
    "Pirates of the Caribbean: The Curse of the Black Pearl:2003": "2026-12-30T23:52:55+00:00",
    "The Dark Knight:2008": "2026-12-31T09:42:57+00:00",
    "Spider-Man:2002": "2026-12-31T18:00:09+00:00",
-   "Casino Royale:2006": "2026-12-31T23:48:45+00:00"
+   "Casino Royale:2006": "2026-12-31T23:48:45+00:00",
+   "The Lord of the Rings: The Return of the King:2003": "2027-01-01T09:59:35+00:00"
   },
   "count": {
    "~The Office:2005": 1,
@@ -1592,9 +1691,10 @@
    "Pirates of the Caribbean: The Curse of the Black Pearl:2003": 1,
    "The Dark Knight:2008": 1,
    "Spider-Man:2002": 1,
-   "Casino Royale:2006": 1
+   "Casino Royale:2006": 1,
+   "The Lord of the Rings: The Return of the King:2003": 1
   },
-  "shown": "movie:36557"
+  "shown": "movie:122"
  },
  "1990s": {
   "used": {
@@ -1609,7 +1709,8 @@
    "The Truman Show:1998": "2026-12-30T23:52:56+00:00",
    "Forrest Gump:1994": "2026-12-31T09:42:57+00:00",
    "~Friends:1994": "2026-12-31T18:00:10+00:00",
-   "The Sixth Sense:1999": "2026-12-31T23:48:46+00:00"
+   "The Sixth Sense:1999": "2026-12-31T23:48:46+00:00",
+   "Braveheart:1995": "2027-01-01T09:59:35+00:00"
   },
   "count": {
    "Jurassic Park:1993": 1,
@@ -1623,9 +1724,10 @@
    "The Truman Show:1998": 1,
    "Forrest Gump:1994": 1,
    "~Friends:1994": 1,
-   "The Sixth Sense:1999": 1
+   "The Sixth Sense:1999": 1,
+   "Braveheart:1995": 1
   },
-  "shown": "movie:745"
+  "shown": "movie:197"
  },
  "1980s": {
   "used": {
@@ -1640,7 +1742,8 @@
    "Rain Man:1988": "2026-12-30T23:52:56+00:00",
    "~Knight Rider:1982": "2026-12-31T09:42:58+00:00",
    "Beverly Hills Cop:1984": "2026-12-31T18:00:10+00:00",
-   "RoboCop:1987": "2026-12-31T23:48:46+00:00"
+   "RoboCop:1987": "2026-12-31T23:48:46+00:00",
+   "Ghostbusters:1984": "2027-01-01T09:59:36+00:00"
   },
   "count": {
    "The Terminator:1984": 1,
@@ -1654,9 +1757,10 @@
    "Rain Man:1988": 1,
    "~Knight Rider:1982": 1,
    "Beverly Hills Cop:1984": 1,
-   "RoboCop:1987": 1
+   "RoboCop:1987": 1,
+   "Ghostbusters:1984": 1
   },
-  "shown": "movie:5548"
+  "shown": "movie:620"
  },
  "1970s": {
   "used": {
@@ -1671,7 +1775,8 @@
    "Halloween:1978": "2026-12-30T23:52:57+00:00",
    "The Exorcist:1973": "2026-12-31T09:42:58+00:00",
    "Chinatown:1974": "2026-12-31T18:00:10+00:00",
-   "Grease:1978": "2026-12-31T23:48:46+00:00"
+   "Grease:1978": "2026-12-31T23:48:46+00:00",
+   "Alien:1979": "2027-01-01T09:59:36+00:00"
   },
   "count": {
    "Taxi Driver:1976": 1,
@@ -1685,9 +1790,10 @@
    "Halloween:1978": 1,
    "The Exorcist:1973": 1,
    "Chinatown:1974": 1,
-   "Grease:1978": 1
+   "Grease:1978": 1,
+   "Alien:1979": 1
   },
-  "shown": "movie:621"
+  "shown": "movie:348"
  },
  "1960s": {
   "used": {
@@ -1702,7 +1808,8 @@
    "Doctor Zhivago:1965": "2026-12-30T23:52:58+00:00",
    "2001: A Space Odyssey:1968": "2026-12-31T09:42:59+00:00",
    "Mary Poppins:1964": "2026-12-31T18:00:11+00:00",
-   "Dr. No:1962": "2026-12-31T23:48:47+00:00"
+   "Dr. No:1962": "2026-12-31T23:48:47+00:00",
+   "Bonnie and Clyde:1967": "2027-01-01T09:59:36+00:00"
   },
   "count": {
    "Psycho:1960": 1,
@@ -1716,9 +1823,10 @@
    "Doctor Zhivago:1965": 1,
    "2001: A Space Odyssey:1968": 1,
    "Mary Poppins:1964": 1,
-   "Dr. No:1962": 1
+   "Dr. No:1962": 1,
+   "Bonnie and Clyde:1967": 1
   },
-  "shown": "movie:646"
+  "shown": "movie:475"
  },
  "1950s-before": {
   "used": {
@@ -1733,7 +1841,8 @@
    "Singin' in the Rain:1952": "2026-12-30T23:52:58+00:00",
    "Modern Times:1936": "2026-12-31T09:42:59+00:00",
    "North by Northwest:1959": "2026-12-31T18:00:11+00:00",
-   "Rear Window:1954": "2026-12-31T23:48:47+00:00"
+   "Rear Window:1954": "2026-12-31T23:48:47+00:00",
+   "Metropolis:1927": "2027-01-01T09:59:37+00:00"
   },
   "count": {
    "Gone with the Wind:1939": 1,
@@ -1747,8 +1856,9 @@
    "Singin' in the Rain:1952": 1,
    "Modern Times:1936": 1,
    "North by Northwest:1959": 1,
-   "Rear Window:1954": 1
+   "Rear Window:1954": 1,
+   "Metropolis:1927": 1
   },
-  "shown": "movie:567"
+  "shown": "movie:19"
  }
 }
